@@ -1,0 +1,20 @@
+[package]
+name = "retriable"
+version = "0.1.1"
+edition = "2024"
+authors = ["darckfast <21337578+Darckfast@users.noreply.github.com>"]
+license = "MIT"
+homepage = "https://darckfast.com/retriable1"
+description = "A Simple and unaltered retry crate for both sync and async Rust"
+repository = "https://github.com/Darckfast/retriable"
+readme = "README.md"
+keywords = ["retry", "unaltered", "sync", "async"]
+
+[dev-dependencies]
+smol = { version = "2.0.0" }
+
+[dependencies]
+smol = { version = "2.0.0", optional = true }
+
+[features]
+async = ["smol"]
